@@ -54,13 +54,13 @@ latest_posts:
         I am interested in how <strong>AI and the Internet of Things (AIoT)</strong> can help smart devices understand daily routines and support everyday health decisions.
       </p>
       <p>
-        I build {% if page.detail_pages_enabled %}<a href="{{ '/projects/00-smart-medication/' | relative_url }}">medication management tools</a>{% else %}medication management tools{% endif %}
-        for patients and caregivers. I released a WeChat Mini Program that turns a prescription photo into a draft plan for the patient to review.
-        To make reminders more reliable, I also built an Android app called Mediary, now in preview.
+        My independent project, {% if page.detail_pages_enabled %}<a href="{{ '/projects/00-smart-medication/' | relative_url }}">Medication Management for Patients and Caregivers</a>{% else %}Medication Management for Patients and Caregivers{% endif %},
+        has two versions. The WeChat Mini Program turns a prescription photo into a draft plan for the patient to review.
+        Mediary for Android, now in preview, schedules reminders directly on the phone.
       </p>
       <p>
-        In a separate course project, I studied whether {% if page.detail_pages_enabled %}<a href="{{ '/projects/01-rag-paper-qa/' | relative_url }}">retrieving passages from scientific papers</a>{% else %}retrieving passages from scientific papers{% endif %}
-        helps language models answer questions about those papers.
+        In my course project, {% if page.detail_pages_enabled %}<a href="{{ '/projects/01-rag-paper-qa/' | relative_url }}">Retrieval-Augmented Question Answering for Scientific Papers</a>{% else %}Retrieval-Augmented Question Answering for Scientific Papers{% endif %},
+        I tested whether showing language models relevant passages improved their answers.
         {% if page.detail_pages_enabled %}Read more about my <a href="{{ '/research/' | relative_url }}">research interests and academic foundations</a>.{% endif %}
       </p>
       <p class="academic-invitation">
@@ -80,14 +80,18 @@ latest_posts:
     <section id="selected-projects" aria-labelledby="projects-heading">
       <h2 id="projects-heading">Selected projects</h2>
       <div class="project-list">
-        {% assign selected_projects = site.projects | sort: 'importance' %}
-        {% for project in selected_projects limit: 3 %}
+        {% assign selected_projects = site.projects | where: 'selected', true | sort: 'importance' %}
+        {% for project in selected_projects %}
+          {% assign version = site.projects | where: 'parent_project', project.url | first %}
           <article class="project-entry">
             <h3>{% if page.detail_pages_enabled %}<a href="{{ project.url | relative_url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}</h3>
             <p>{{ project.description }}</p>
             <div class="project-links">
               {% if page.detail_pages_enabled %}<a href="{{ project.url | relative_url }}">Overview</a>{% endif %}
-              {% if project.github %}
+              {% if version %}
+                <a href="{{ project.github }}">WeChat Mini Program <span aria-hidden="true">↗</span></a>
+                <a href="{{ version.github }}">{{ version.title }} <span aria-hidden="true">↗</span></a>
+              {% elsif project.github %}
                 <a href="{{ project.github }}">Code <span aria-hidden="true">↗</span></a>
               {% endif %}
             </div>

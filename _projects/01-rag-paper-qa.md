@@ -3,6 +3,7 @@ layout: page
 title: Retrieval-Augmented Question Answering for Scientific Papers
 description: I compared Qwen2.5-7B and Mistral-7B with and without retrieval on 22 questions from 10 QASPER papers. Both models scored higher with retrieval on this sample.
 importance: 1
+selected: true
 category: applied-ai
 github: https://github.com/XINGYI-PU/rag-paper-qa
 ---

@@ -16,7 +16,7 @@ What can a connected device infer from a sensor reading, and when should it ask 
 
 ## Digital health
 
-I am interested in how patients and caregivers can coordinate around a shared medication record. In my [WeChat Mini Program]({{ '/projects/00-smart-medication/' | relative_url }}), patients review a draft plan before saving it. Family members with permission can view confirmed dose records. A question I want to study is how these choices affect the effort patients spend checking and sharing information.
+In [Medication Management for Patients and Caregivers]({{ '/projects/00-smart-medication/' | relative_url }}), I explore how patients and caregivers can coordinate around a shared medication record. In the WeChat Mini Program, patients review a draft plan before saving it. Family members with permission can view confirmed dose records. I want to study how these choices affect the effort patients spend checking and sharing information.
 
 ## Personalized decision support
 
