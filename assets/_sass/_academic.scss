@@ -200,23 +200,6 @@ body > .container[role="main"] {
   letter-spacing: 0.05em;
 }
 
-.profile-pronunciation button {
-  display: inline-grid;
-  place-items: center;
-  width: 28px;
-  height: 28px;
-  padding: 0;
-  border: 0;
-  border-radius: 50%;
-  background: transparent;
-  color: var(--global-theme-color);
-  cursor: pointer;
-}
-
-.profile-pronunciation button:hover {
-  background: #edf4f9;
-}
-
 .profile-degree,
 .profile-affiliation {
   margin-bottom: 12px;
@@ -533,16 +516,8 @@ footer[role="contentinfo"] > .container {
   }
 }
 
-@media (max-width: 350px) {
-  .profile-pronunciation {
-    gap: 3px;
-    font-size: 13px;
-  }
-}
-
 @media print {
   #navbar,
-  .profile-pronunciation button,
   .profile-index,
   footer[role="contentinfo"] {
     display: none !important;
