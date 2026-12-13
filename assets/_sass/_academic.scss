@@ -180,9 +180,41 @@ body > .container[role="main"] {
 }
 
 .academic-profile .profile-name {
-  margin: 0 0 15px;
+  margin: 0 0 5px;
   font-size: 39px;
   line-height: 1.15;
+}
+
+.profile-pronunciation {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 12px;
+  color: #526778;
+  white-space: nowrap;
+}
+
+.profile-pronunciation [lang="zh-Hans"] {
+  color: var(--academic-heading);
+  font-size: 17px;
+  letter-spacing: 0.05em;
+}
+
+.profile-pronunciation button {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: transparent;
+  color: var(--global-theme-color);
+  cursor: pointer;
+}
+
+.profile-pronunciation button:hover {
+  background: #edf4f9;
 }
 
 .profile-degree,
@@ -501,8 +533,16 @@ footer[role="contentinfo"] > .container {
   }
 }
 
+@media (max-width: 350px) {
+  .profile-pronunciation {
+    gap: 3px;
+    font-size: 13px;
+  }
+}
+
 @media print {
   #navbar,
+  .profile-pronunciation button,
   .profile-index,
   footer[role="contentinfo"] {
     display: none !important;

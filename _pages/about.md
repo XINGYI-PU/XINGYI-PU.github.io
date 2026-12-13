@@ -24,6 +24,21 @@ latest_posts:
     <img class="profile-photo" src="{{ '/assets/img/xingyi-pu-portrait.png' | relative_url }}" alt="Portrait of Xingyi Pu" width="1024" height="1536" fetchpriority="high">
     <p class="profile-eyebrow">YONSEI UNIVERSITY</p>
     <h1 class="profile-name">Xingyi Pu</h1>
+    <p class="profile-pronunciation">
+      <span lang="zh-Hans">蒲兴弋</span>
+      <span lang="zh-Latn-pinyin">Pú Xīngyì</span>
+      <button
+        type="button"
+        aria-label="Play the Mandarin pronunciation of 蒲兴弋"
+        title="Listen to the Mandarin pronunciation"
+        onclick="const clip = document.getElementById('name-audio'); clip.currentTime = 0; clip.play()"
+      >
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M11 4 5.5 9H2v6h3.5l5.5 5zM15 8a6 6 0 0 1 0 8M18 5a10 10 0 0 1 0 14"></path>
+        </svg>
+      </button>
+    </p>
+    <audio id="name-audio" preload="none" src="{{ '/assets/audio/xingyi-pu.wav' | relative_url }}"></audio>
     <p class="profile-role">B.S. Candidate<br>Artificial Intelligence</p>
     <p class="profile-affiliation">Yonsei University</p>
 
