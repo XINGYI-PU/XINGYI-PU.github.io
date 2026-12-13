@@ -50,33 +50,30 @@ latest_posts:
     <section id="biography" aria-labelledby="biography-heading">
       <h2 id="biography-heading">Biography</h2>
       <p>
-        I am an undergraduate student in <strong>Artificial Intelligence at Yonsei University</strong>, based in Seoul, South Korea. My interests span
-        <strong>artificial intelligence, the Internet of Things (IoT), and intelligent systems</strong>. I enjoy exploring new ideas, learning unfamiliar
-        technologies, and combining intelligent software with connected devices to solve practical problems.
+        I am an undergraduate studying <strong>Artificial Intelligence at Yonsei University</strong> in Seoul, South Korea.
+        I am interested in how <strong>AI and the Internet of Things (AIoT)</strong> can help smart devices understand daily routines and support everyday health decisions.
       </p>
       <p>
-        I am currently developing a {% if page.detail_pages_enabled %}<a href="{{ '/projects/00-smart-medication/' | relative_url }}">smart medication management system</a>{% else %}smart medication management system{% endif %}, exploring a
-        Bluetooth-enabled pillbox concept and a WeChat Mini Program for reminders and user interaction. I also remain interested in intelligent vehicles
-        and sustainable transportation, particularly learning-based perception and decision-making for safer, more efficient mobility.
+        I build {% if page.detail_pages_enabled %}<a href="{{ '/projects/00-smart-medication/' | relative_url }}">medication management tools</a>{% else %}medication management tools{% endif %}
+        for patients and caregivers. I released a WeChat Mini Program that turns a prescription photo into a draft plan for the patient to review.
+        To make reminders more reliable, I also built an Android app called Mediary, now in preview.
       </p>
       <p>
-        My preparation spans programming, machine learning, mathematics, and computer systems. I am currently strengthening my foundations in sensor
-        fusion and intelligent transportation systems.
-        {% if page.detail_pages_enabled %}More about my <a href="{{ '/research/' | relative_url }}">research interests and academic foundations</a>.{% endif %}
+        In a separate course project, I studied whether {% if page.detail_pages_enabled %}<a href="{{ '/projects/01-rag-paper-qa/' | relative_url }}">retrieving passages from scientific papers</a>{% else %}retrieving passages from scientific papers{% endif %}
+        helps language models answer questions about those papers.
+        {% if page.detail_pages_enabled %}Read more about my <a href="{{ '/research/' | relative_url }}">research interests and academic foundations</a>.{% endif %}
       </p>
       <p class="academic-invitation">
-        I welcome opportunities to develop my research and technical skills in AI, IoT, intelligent mobility, and connected systems.
+        I welcome research opportunities in AIoT, smart devices, and digital health.
       </p>
     </section>
 
     <section id="research-interests" aria-labelledby="research-heading">
       <h2 id="research-heading">Research interests</h2>
       <ul class="research-list">
-        <li><strong>AI and connected devices.</strong> Intelligent software, IoT, medication reminders, digital tracking, and smart healthcare applications.</li>
-        <li><strong>Autonomous driving.</strong> Deep learning, sensor fusion, obstacle detection, path planning, and real-time decision-making.</li>
-        <li><strong>Vehicular communication.</strong> V2V and V2I systems for safer and more coordinated traffic.</li>
-        <li><strong>Human-vehicle interaction.</strong> Intuitive interfaces and trustworthy interaction in semi-autonomous and autonomous vehicles.</li>
-        <li><strong>Sustainable transportation.</strong> AI-assisted route optimization, emission reduction, electric mobility, and smart-city integration.</li>
+        <li><strong>AIoT and smart devices.</strong> How can AI models combine sensor data and user feedback to understand daily routines?</li>
+        <li><strong>Digital health.</strong> How can patients share medication records with caregivers while retaining control over what they share?</li>
+        <li><strong>Personalized decision support.</strong> How can reminders adapt to changes in daily routines and remain easy to adjust?</li>
       </ul>
     </section>
 

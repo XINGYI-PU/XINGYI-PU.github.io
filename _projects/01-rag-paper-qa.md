@@ -1,26 +1,31 @@
 ---
 layout: page
-title: RAG Scientific Paper QA
-description: A retrieval-augmented assistant for grounded question answering over scientific papers.
+title: Retrieval-Augmented Question Answering for Scientific Papers
+description: I compared Qwen2.5-7B and Mistral-7B with and without retrieval on 22 questions from 10 QASPER papers. Both models scored higher with retrieval on this sample.
 importance: 1
 category: applied-ai
 github: https://github.com/XINGYI-PU/rag-paper-qa
 ---
 
+**2026 · Independent course project**
+
 ## Overview
 
-This project explores whether retrieval-augmented generation can make answers about scientific papers easier to verify and less dependent on a language model's general knowledge. It uses a small, reproducible sample from the QASPER dataset and compares direct generation with retrieval-grounded generation.
+Does giving a language model relevant passages from a paper improve its answers about that paper? I built a retrieval-augmented generation (RAG) pipeline and tested two models on the same 22 questions from 10 papers in the QASPER dataset.
 
 ## Technical approach
 
-- Converts papers into overlapping text chunks and embeds them with `BAAI/bge-m3`.
-- Builds a FAISS index and retrieves supporting passages with cosine similarity.
-- Generates answers with Qwen2.5-7B-Instruct or Mistral-7B-Instruct-v0.3.
-- Compares four settings: direct and RAG generation with each model.
-- Supports quantitative evaluation, manual scoring, and evidence-hit analysis.
-- Provides a Streamlit interface that displays answers, retrieved evidence, and similarity scores.
-- Includes a mock mode for lightweight testing without downloading large models.
+- I split each paper into overlapping passages, encoded them with BGE-M3, and indexed the embeddings with FAISS.
+- For each question, I compared answers from Qwen2.5-7B and Mistral-7B with and without passages retrieved by cosine similarity.
+- I built a Streamlit interface to inspect answers alongside retrieved passages and similarity scores.
 
-**Technologies:** Python, Hugging Face Transformers, FAISS, Streamlit, QASPER, Qwen, and Mistral.
+## Results
 
-[View source code and documentation on GitHub](https://github.com/XINGYI-PU/rag-paper-qa).
+I scored each answer manually on a scale from 0 (incorrect) to 2 (correct). On this sample, both models earned higher mean scores with retrieval.
+
+- **Qwen2.5-7B** went from 0.18 without retrieval to 1.64 with retrieval.
+- **Mistral-7B** went from 0.14 without retrieval to 1.27 with retrieval.
+
+**Technologies:** Python, Hugging Face Transformers, BGE-M3, FAISS, and Streamlit.
+
+[View source code and documentation on GitHub]({{ page.github }}).

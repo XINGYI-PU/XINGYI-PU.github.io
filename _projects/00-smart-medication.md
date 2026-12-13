@@ -1,26 +1,26 @@
 ---
 layout: page
-title: Smart Medication Management System
-description: An ongoing IoT project exploring a Bluetooth-enabled pillbox concept, medication reminders, and a WeChat Mini Program.
-importance: 0
+title: Medication Management for Patients and Caregivers
+description: A publicly released WeChat Mini Program that turns prescription photos into draft medication plans and lets patients share confirmed dose records with family members.
+importance: -1
 category: connected-health
+github: https://github.com/XINGYI-PU/mediary-miniprogram
 ---
 
-**January 2026-Present · Personal project**
+**2026–Present · Independent project · WeChat Mini Program · Public release**
 
 ## Overview
 
-I am developing a smart medication management system that combines Internet of Things (IoT) technology with medication reminders and digital tracking. The project explores how connected devices and a mobile interface can support medication management and user interaction.
+I built a WeChat Mini Program to help patients set up medication reminders from a prescription photo. Patients review the plan before saving it and choose which family members can see their confirmed dose records.
 
-## Current work
+## From prescription photo to medication plan
 
-- Designed a Bluetooth-enabled pillbox concept for medication management.
-- Developing a WeChat Mini Program for reminders and user interaction.
-- Exploring medication adherence tracking and smart healthcare applications.
-- Gaining hands-on experience in IoT, product design, and problem solving.
+- Tencent Cloud OCR extracts the text from a prescription photo. A large language model organizes it into a draft medication plan.
+- The patient must confirm each dose, how often to take it, and when to receive reminders before saving the plan.
+- Authorized family members have read-only access to confirmed dose records.
 
-The hardware is at the concept stage and the Mini Program is in development.
+WeChat limits how apps can send notifications. I built [Mediary for Android]({{ '/projects/mediary-android/' | relative_url }}) to schedule reminders directly on the phone.
 
-**Technologies and skills:** Internet of Things (IoT), WeChat Mini Programs, Artificial Intelligence (AI), and product design.
+**Technologies:** WeChat Mini Programs, Tencent Cloud OCR, and large language models.
 
-[View this project on LinkedIn](https://www.linkedin.com/in/xingyipu/details/projects/).
+[View source code and documentation on GitHub]({{ page.github }}).

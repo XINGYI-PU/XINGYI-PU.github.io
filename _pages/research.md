@@ -2,33 +2,25 @@
 layout: page
 title: research
 permalink: /research/
-description: Research interests in artificial intelligence, the Internet of Things, and intelligent mobility.
+description: AI and the Internet of Things (AIoT), smart devices, and digital health.
 nav: true
 published: true
 nav_order: 1
 ---
 
-I am interested in combining artificial intelligence with connected devices to solve practical problems. My interests include the Internet of Things (IoT), intelligent systems, and intelligent vehicles and transportation. I am currently developing the mathematical, programming, and systems foundations needed to pursue research in these areas.
+I am interested in how AI models can use sensor data and user feedback to understand human behavior. Medication management gives me a concrete setting in which to explore this question. A reminder can arrive on time, but only the person receiving it knows whether it fits their routine.
 
-## AI and the Internet of Things
+## AIoT and smart devices
 
-I am exploring how intelligent software and connected devices can support everyday tasks. My ongoing [Smart Medication Management System]({{ '/projects/00-smart-medication/' | relative_url }}) combines medication reminders and digital tracking with a Bluetooth-enabled pillbox concept and a WeChat Mini Program in development. This work is helping me build practical skills in IoT, product design, and problem solving while exploring medication adherence and smart healthcare applications.
+What can a connected device infer from a sensor reading, and when should it ask for confirmation? A sensor might register that a pillbox opened, but that alone cannot tell us whether someone took a dose. I want to explore how AI models can use corrections from users to interpret ambiguous signals like these.
 
-## Autonomous driving
+## Digital health
 
-I am interested in deep learning and sensor-fusion methods that improve perception, planning, and control for self-driving vehicles. Relevant problems include obstacle detection, path planning, and real-time traffic-aware decision-making.
+I am interested in how patients and caregivers can coordinate around a shared medication record. In my [WeChat Mini Program]({{ '/projects/00-smart-medication/' | relative_url }}), patients review a draft plan before saving it. Family members with permission can view confirmed dose records. A question I want to study is how these choices affect the effort patients spend checking and sharing information.
 
-## Vehicular communication
+## Personalized decision support
 
-Vehicle-to-vehicle (V2V) and vehicle-to-infrastructure (V2I) communication can improve road safety and traffic efficiency. I am interested in predictive models that help vehicles coordinate their behavior using shared information.
-
-## Human-vehicle interaction
-
-Autonomous systems must communicate their intentions clearly and support safe, intuitive interaction. I am interested in interfaces that improve trust, usability, and situational awareness for drivers and passengers.
-
-## Sustainable transportation
-
-AI can contribute to more sustainable mobility through route optimization, reduced emissions, electric-vehicle integration, and smart-city coordination. I hope to explore how intelligent transportation systems can balance efficiency, safety, and environmental impact.
+In [Mediary for Android]({{ '/projects/mediary-android/' | relative_url }}), I focused on delivering scheduled reminders reliably, including after a phone restarts. I would like to explore how a device could learn from feedback about inconvenient reminders and suggest changes that users can review, adjust, or decline.
 
 ## Academic foundations
 
