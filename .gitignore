@@ -20,9 +20,8 @@ vendor
 __pycache__/
 *.pyc
 
-# Keep local publishing outputs and the temporarily unpublished CV private.
+# Keep local publishing outputs and RenderCV sources private.
 output/
 _data/cv.yml
 _pages/cv.md
-assets/pdf/xingyi-pu-cv.pdf
 assets/rendercv/rendercv_output/

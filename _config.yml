@@ -217,7 +217,6 @@ kramdown:
 # Includes & excludes
 include: ["_pages"]
 exclude:
-  - assets/pdf/xingyi-pu-cv.pdf # Temporarily omit the CV download from the generated site; remove to reopen.
   - AGENTS.md
   - al-folio-upgrade-report.md
   - bin/

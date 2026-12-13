@@ -31,6 +31,7 @@ latest_posts:
       <a href="mailto:{{ site.data.socials.email }}">{{ site.data.socials.email }}</a>
       <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
       <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/" rel="me">LinkedIn</a>
+      <a href="{{ site.data.socials.cv_pdf | relative_url }}">CV (PDF)</a>
     </div>
 
     <nav class="profile-index" aria-label="On this page">
